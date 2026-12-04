@@ -64,7 +64,7 @@ return {
       },
       { "<leader>cW", "<cmd>LivePreview close<cr>", desc = "Live Preview (web) cerrar" },
       { "<leader>cu", "<cmd>LivePreviewUrl<cr>", desc = "Live Preview (web) copiar URL" },
-      { "<leader>cf", "<cmd>LivePreview pick<cr>", desc = "Live Preview (web) elegir archivo" },
+      { "<leader>cb", "<cmd>LivePreview pick<cr>", desc = "Live Preview (web) elegir archivo" },
     },
   },
 }
